@@ -14,27 +14,27 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.4.0",
-    "agents": "0.36.0",
+    "agents": "0.37.1",
     "jose": "^6.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.3",
+    "@cloudflare/vite-plugin": "2.2.0",
     "@types/node": "^26.6.12",
-    "cf": "1.1.0",
-    "oxfmt": "0.82.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "cf": "1.2.0",
+    "oxfmt": "0.83.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.30.1",
       "onFail": "error"
     },
     "runtime": {
       "name": "node",
-      "version": "26.15.0",
+      "version": "26.15.1",
       "onFail": "error"
     }
   }
